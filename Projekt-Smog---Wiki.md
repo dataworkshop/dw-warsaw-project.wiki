@@ -4,6 +4,7 @@
 * Wizualizacja wyników predykcji
 
 **2. Źródła danych**
+
 Dane pogodowe dla Warszawy. Warszawa ma kod 375:
 * [IMGW - 2014](https://dane.imgw.pl/data/dane_pomiarowo_obserwacyjne/dane_meteorologiczne/terminowe/synop/2014/ )
 * [IMGW - 2015](https://dane.imgw.pl/data/dane_pomiarowo_obserwacyjne/dane_meteorologiczne/terminowe/synop/2015/ )
@@ -13,3 +14,12 @@ Dane pogodowe dla Warszawy. Warszawa ma kod 375:
 
 Dane zanieczyszczenia:
 * [GIOS](http://powietrze.gios.gov.pl/pjp/archives#)
+
+**3. Założenia**
+
+* analizujemy dane godzinowe / pogodowe z 4 lat (lata 2014-2018)
+* dla stacji z al. Niepodległości 
+* skasowaliśmy kolumny: 
+-statusy
+-te, w których liczba pustych wierszy jest powyżej 6 tysięcy
+
