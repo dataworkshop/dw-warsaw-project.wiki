@@ -4,8 +4,11 @@
 * Wizualizacja wyników predykcji
 
 2. Źródła danych
-
 Dane pogodowe dla Warszawy. Warszawa ma kod 375:
-https://dane.imgw.pl/data/dane_pomiarowo_obserwacyjne/dane_meteorologiczne/terminowe/synop/2018/ 
-
-http://powietrze.gios.gov.pl/pjp/archives#
+[IMGW - 2014](https://dane.imgw.pl/data/dane_pomiarowo_obserwacyjne/dane_meteorologiczne/terminowe/synop/2014/ )
+[IMGW - 2015](https://dane.imgw.pl/data/dane_pomiarowo_obserwacyjne/dane_meteorologiczne/terminowe/synop/2015/ )
+[IMGW - 2016](https://dane.imgw.pl/data/dane_pomiarowo_obserwacyjne/dane_meteorologiczne/terminowe/synop/2016/ )
+[IMGW - 2017](https://dane.imgw.pl/data/dane_pomiarowo_obserwacyjne/dane_meteorologiczne/terminowe/synop/2017/ )
+[IMGW - 2018](https://dane.imgw.pl/data/dane_pomiarowo_obserwacyjne/dane_meteorologiczne/terminowe/synop/2018/ )
+Dane zanieczyszczenia:
+[GIOS](http://powietrze.gios.gov.pl/pjp/archives#)
