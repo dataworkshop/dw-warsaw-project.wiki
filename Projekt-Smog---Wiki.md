@@ -20,8 +20,6 @@ Dane zanieczyszczenia:
 * analizujemy dane godzinowe / pogodowe z 4 lat (lata 2014-2018)
 * dla stacji z al. Niepodległości 
 * skasowaliśmy kolumny:
-
--statusy
-
--te, w których liczba pustych wierszy jest powyżej 6 tysięcy
+* * statusy
+* * te, w których liczba pustych wierszy jest powyżej 6 tysięcy
 
