@@ -74,4 +74,5 @@ W ocenach dokonywanych pod kątem spełnienia kryteriów odniesionych do ochrony
 − dwutlenek siarki SO 2 ,
 − tlenki azotu NO x ,
 − ozon O 3 .
-"
+
+https://www.datasciencecentral.com/profiles/blogs/list-of-time-series-methods-in-one-picture
