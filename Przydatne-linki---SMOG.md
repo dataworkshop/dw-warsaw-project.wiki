@@ -1,7 +1,6 @@
 Linki DW smog:
 prognoza pogody dla Warszawy:
-* https://api.openweathermap.org/data/2.5/forecast?id=7531926&APPID=d42ae0550e6312f9e3b422c84a7da8cb
-* https://api.openweathermap.org/data/2.5/forecast?id=7531926&APPID=d42ae0550e6312f9e3b422c84a7da8cb
+* https://api.openweathermap.org
 * https://www.analyticsvidhya.com/blog/2018/09/multivariate-time-series-guide-forecasting-modeling-python-codes/
 * https://www.machinelearningplus.com/time-series/vector-autoregression-examples-python/
 * http://aqicn.org/city/poland/mazowieckie/warszawa/marszalkowska/pl/m/
